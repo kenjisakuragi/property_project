@@ -6030,8 +6030,8 @@
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_20982708/"
   },
   "suumo:nc_20996841": {
-    "price": 74500000,
-    "name": "◆渋谷・恵比寿・代官山駅利用可◆終電を気にせず遊べる",
+    "price": 73000000,
+    "name": "渋谷３（渋谷駅） 7300万円",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_20996841/"
   },
   "suumo:nc_20998082": {
@@ -17905,8 +17905,8 @@
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21817826/"
   },
   "suumo:nc_21815598": {
-    "price": 24000000,
-    "name": "代々木３（参宮橋駅） 2400万円",
+    "price": 23500000,
+    "name": "代々木３（参宮橋駅） 2350万円",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21815598/"
   },
   "suumo:nc_21810946": {
@@ -18340,8 +18340,8 @@
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21851520/"
   },
   "suumo:nc_21854010": {
-    "price": 61800000,
-    "name": "代々木１（代々木駅） 6180万円",
+    "price": 59800000,
+    "name": "代々木１（代々木駅） 5980万円",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21854010/"
   },
   "suumo:nc_21854603": {
@@ -20560,7 +20560,7 @@
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21988088/"
   },
   "suumo:nc_20680281": {
-    "price": 94800000,
+    "price": 89800000,
     "name": "～渋谷区アドレス～○西新宿五丁目駅より徒歩4分！〇複数路線利用可能！",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_20680281/"
   },
@@ -20885,7 +20885,7 @@
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22015919/"
   },
   "suumo:nc_22015927": {
-    "price": 59800000,
+    "price": 54800000,
     "name": "■三井のリハウス■陽当り・眺望良好な住戸2026年3月室内リフォーム済",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22015927/"
   },
@@ -21765,7 +21765,7 @@
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22071880/"
   },
   "suumo:nc_22055282": {
-    "price": 72990000,
+    "price": 71990000,
     "name": "≪本日見学出来ます≫ペット可×幡ヶ谷駅徒歩9分、17帖LDKの上質リノベ邸",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22055282/"
   },
@@ -22535,7 +22535,7 @@
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22130242/"
   },
   "suumo:nc_22129508": {
-    "price": 67800000,
+    "price": 66800000,
     "name": "４駅３路線利用可■代々木八幡駅より徒歩８分■リフォーム済■角部屋",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22129508/"
   },
@@ -25610,7 +25610,7 @@
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22175810/"
   },
   "suumo:nc_22345770": {
-    "price": 74800000,
+    "price": 69800000,
     "name": "仕事帰りも23時まで内見可能！期間限定特典有！詳細【諸費用】英語中国語対応可",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22345770/"
   },
@@ -25883,5 +25883,135 @@
     "price": 99980000,
     "name": "≪いまからのご見学可能です≫ご自宅送迎によるご来店・ご内覧サービス実施中",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22359022/"
+  },
+  "suumo:nc_22366011": {
+    "price": 32800000,
+    "name": "「幡ヶ谷駅」徒歩10分。商店街を抜けた先に佇む、渋谷区のデザイナーズ物件。",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22366011/"
+  },
+  "suumo:nc_22366000": {
+    "price": 40980000,
+    "name": "【月々10万円台～】「笹塚駅」歩5分に住めます 約14.3畳のゆとりあるLDK",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22366000/"
+  },
+  "suumo:nc_22365973": {
+    "price": 49800000,
+    "name": "「幡ヶ谷駅」徒歩2分 「代々木上原」も徒歩12分 ペット飼育可能です",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22365973/"
+  },
+  "suumo:nc_22365959": {
+    "price": 49990000,
+    "name": "「代々木上原駅」から歩いて1分 駅前商店街で日々のお買い物が充実します！",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22365959/"
+  },
+  "suumo:nc_22365999": {
+    "price": 53800000,
+    "name": "「代々木八幡駅」歩8分/ドッグランがある代々木公園まで徒歩7分/庭付きです！",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22365999/"
+  },
+  "suumo:nc_21864081": {
+    "price": 54980000,
+    "name": "【金利最優遇1.145％】「表参道駅」徒歩8分・「渋谷ヒカリエ」徒歩14分♪",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21864081/"
+  },
+  "suumo:nc_22366012": {
+    "price": 56990000,
+    "name": "『新宿』まで5分で行ける、「幡ヶ谷駅」から徒歩3分！全室に収納を備えた2LDK!",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22366012/"
+  },
+  "suumo:nc_22372452": {
+    "price": 59800000,
+    "name": "眺望の抜けた最上階・南向き！「新宿駅」5分の好ポジションです！資料だけでも",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22372452/"
+  },
+  "suumo:nc_22370928": {
+    "price": 61800000,
+    "name": "【渋谷駅徒歩10分の3DK】スーパーもコンビニも徒歩1分☆資料送ります♪",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22370928/"
+  },
+  "suumo:nc_22366015": {
+    "price": 62800000,
+    "name": "日々の買い物に便利な「十号通り商店街」まで徒歩3分です/詳しい資料送ります",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22366015/"
+  },
+  "suumo:nc_22365954": {
+    "price": 66800000,
+    "name": "☆「代々木公園駅」歩8分☆61㎡超の内装リノベ済み2LDK 物件カタログあり♪",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22365954/"
+  },
+  "suumo:nc_22366008": {
+    "price": 66990000,
+    "name": "「笹塚駅」歩7分 帰り道にショッピングモール利用できます!「幡ヶ谷駅」も7分!",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22366008/"
+  },
+  "suumo:nc_22365976": {
+    "price": 74800000,
+    "name": "「参宮橋」4分 物件が生まれ変わる瞬間見て見たくないですか。12月末完工予定",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22365976/"
+  },
+  "suumo:nc_22365964": {
+    "price": 74800000,
+    "name": "初台駅徒歩2分 耐震補強工事実施済み ワイドなルーフバルコニー付きです。",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22365964/"
+  },
+  "suumo:nc_22374196": {
+    "price": 99800000,
+    "name": "◆内見できます！、◆フルリフォーム済（綺麗な内装）、◆陽当良好、◆ペット可",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22374196/"
+  },
+  "suumo:nc_22373246": {
+    "price": 49900000,
+    "name": "【いまからのご見学可能です】ご自宅送迎によるご来店・ご内覧サービス実施中",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22373246/"
+  },
+  "suumo:nc_22375520": {
+    "price": 54800000,
+    "name": "仕事帰りも23時まで内見可能！期間限定特典有！詳細【諸費用】英語中国語対応可",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22375520/"
+  },
+  "suumo:nc_22370620": {
+    "price": 54980000,
+    "name": "仕事帰りも23時まで内見可能！期間限定特典有！詳細【諸費用】英語中国語対応可",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22370620/"
+  },
+  "suumo:nc_22373507": {
+    "price": 56800000,
+    "name": "富ヶ谷１（代々木公園駅） 5680万円",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22373507/"
+  },
+  "suumo:nc_22375099": {
+    "price": 61990000,
+    "name": "仕事帰りも23時まで内見可能！期間限定特典有！詳細【諸費用】英語中国語対応可",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22375099/"
+  },
+  "suumo:nc_22375285": {
+    "price": 69990000,
+    "name": "仕事帰りも23時まで内見可能！期間限定特典有！詳細【諸費用】英語中国語対応可",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22375285/"
+  },
+  "suumo:nc_22370562": {
+    "price": 73990000,
+    "name": "仕事帰りも23時まで内見可能！期間限定特典有！詳細【諸費用】英語中国語対応可",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22370562/"
+  },
+  "suumo:nc_22375430": {
+    "price": 74980000,
+    "name": "仕事帰りも23時まで内見可能！期間限定特典有！詳細【諸費用】英語中国語対応可",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22375430/"
+  },
+  "suumo:nc_22375646": {
+    "price": 88990000,
+    "name": "仕事帰りも23時まで内見可能！期間限定特典有！詳細【諸費用】英語中国語対応可",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22375646/"
+  },
+  "suumo:nc_22370658": {
+    "price": 89990000,
+    "name": "仕事帰りも23時まで内見可能！期間限定特典有！詳細【諸費用】英語中国語対応可",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22370658/"
+  },
+  "suumo:nc_22371536": {
+    "price": 95800000,
+    "name": "神宮前２（明治神宮前駅） 9580万円",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22371536/"
   }
 }
