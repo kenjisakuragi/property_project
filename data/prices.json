@@ -25630,7 +25630,7 @@
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22345462/"
   },
   "suumo:nc_21727814": {
-    "price": 99990000,
+    "price": 94990000,
     "name": "◇新規リノベ物件・空室のお部屋◇即日見学可能、お気軽にお問合せください",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_21727814/"
   },
@@ -27953,5 +27953,10 @@
     "price": 61800000,
     "name": "恵比寿４（恵比寿駅） 6180万円",
     "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22532490/"
+  },
+  "suumo:nc_22533065": {
+    "price": 61800000,
+    "name": "◎恵比寿エリアを生活圏に、快適な都市生活◎",
+    "url": "https://suumo.jp/ms/chuko/tokyo/sc_shibuya/nc_22533065/"
   }
 }
